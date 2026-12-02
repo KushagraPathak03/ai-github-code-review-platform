@@ -1,0 +1,19 @@
+* { box-sizing: border-box }
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; background: light-dark(#eef3f7, #101820); color: light-dark(#13232f, #e6eff6); --surface: light-dark(#fff, #17232f); --border: light-dark(#c3d2dd, #405563) }
+body { margin: 0 }
+main { max-width: 78rem; margin: auto; padding: clamp(1rem, 5vw, 4rem) }
+header { margin-bottom: 2rem }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); letter-spacing: -.05em; margin: 0 }
+p { line-height: 1.5 }
+.workspace { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1rem; align-items: start }
+form, section { background: var(--surface); border: 1px solid var(--border); padding: clamp(1rem, 3vw, 2rem); border-radius: .85rem; min-width: 0 }
+form { display: grid; gap: .65rem }
+label { font-weight: 600 }
+input, textarea { width: 100%; border: 1px solid var(--border); border-radius: .4rem; padding: .65rem; background: transparent; color: inherit; font: 1rem ui-monospace, monospace }
+textarea { min-height: 16rem; resize: vertical }
+button { justify-self: start; font: inherit; font-weight: 650; color: #fff; background: #155d54; border: 0; border-radius: .4rem; padding: .75rem 1rem; cursor: pointer }
+button:disabled { opacity: .65; cursor: wait }
+h2 { margin-top: 0 }
+article { border-top: 1px solid var(--border); padding-top: 1rem }
+article h3 { margin: .35rem 0 }
+@media (max-width: 48rem) { .workspace { grid-template-columns: 1fr } }
