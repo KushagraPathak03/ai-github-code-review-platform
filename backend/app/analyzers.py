@@ -41,6 +41,7 @@ def analyze_python(path: str, source: str) -> list[Finding]:
         )
 
     try:
+        # Parse submitted source without importing or executing it.
         tree = ast.parse(source)
     except (SyntaxError, RecursionError) as error:
         line = max(getattr(error, "lineno", None) or 1, 1)
