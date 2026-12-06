@@ -43,3 +43,5 @@ Invoke-RestMethod http://127.0.0.1:8000/api/v1/ready
 The readiness endpoint reports whether the configured PostgreSQL database is at the current migration revision. Set `POSTGRES_PORT` in `.env` to change the host port. The API container uses port 5432 on the internal network. Redis is reserved for the future worker.
 
 See [architecture](docs/architecture.md), [security boundaries](SECURITY.md) and [project status](PROJECT_STATUS.md).
+
+Check that the API is running at `http://127.0.0.1:8000/api/v1/health`.
